@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f1">
+  <title>Escanear QR · Vallegrande</title>
+  <link rel="stylesheet" href="../styles/global.css">
+</head>
+<body class="app-page">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand brand-dark institution-brand" href="perfil.html"><span class="brand-mark">V</span><span>VALLEGRANDE<span class="brand-dot">.</span></span></a>
+      <span class="sidebar-label">MENÚ</span>
+      <nav class="side-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="perfil.html"><span class="nav-icon">⌂</span> Inicio</a>
+        <a class="nav-link" href="perfil.html"><span class="nav-icon">▤</span> Mi pasaporte</a>
+        <a class="nav-link active" href="scaner.html"><span class="nav-icon">▦</span> Escanear QR</a>
+      </nav>
+      <div class="sidebar-event">
+        <span class="event-label">FESTIVAL EN VALLEGRANDE</span>
+        <div class="event-mini-art"><span>FESTIVAL<br><b>TECH</b></span><span class="event-spark">✳</span></div>
+        <strong>Proyectos tecnológicos</strong><small>Ideas creadas por estudiantes</small>
+        <a href="perfil.html">Ver pasaporte <span>↗</span></a>
+      </div>
+      <div class="sidebar-user"><span class="avatar avatar-lilac" data-profile-initials>VG</span><span class="user-meta"><strong data-profile-name>Estudiante</strong><small data-profile-username>Mi cuenta</small></span><button aria-label="Cerrar sesión" data-logout>↪</button></div>
+    </aside>
+
+    <main class="main-content scanner-main">
+      <header class="topbar">
+        <div class="breadcrumb"><span>MI ESPACIO</span><b>/</b> Escanear código QR</div>
+        <div class="topbar-actions"><button class="icon-button notification-button" aria-label="Notificaciones">♧<i></i></button><span class="topbar-divider"></span><span class="avatar avatar-lilac avatar-small" data-profile-initials>VG</span><span class="topbar-name" data-profile-name>Estudiante</span></div>
+      </header>
+
+      <div class="scanner-layout">
+        <section class="scanner-intro">
+          <span class="eyebrow eyebrow-dark">FESTIVAL DE PROYECTOS TECNOLÓGICOS</span>
+          <h1>Explora ideas.<br><span>Registra tu visita.</span></h1>
+          <p>Escanea el código QR de cada proyecto para guardar ese espacio de Vallegrande en tu pasaporte.</p>
+          <div class="scanner-perks"><div><span class="perk-icon perk-purple">⚙</span><span><strong>Explora proyectos</strong><small>Conoce lo que crean los estudiantes</small></span></div><div><span class="perk-icon perk-lime">▤</span><span><strong>Registra tu visita</strong><small>Cada QR suma un nuevo espacio</small></span></div><div><span class="perk-icon perk-orange">↗</span><span><strong>Completa tu ruta</strong><small>Visita todos los puntos del festival</small></span></div></div>
+          <a class="scanner-back-link" href="perfil.html"><span>←</span> Volver a mi pasaporte</a>
+        </section>
+
+        <section class="scanner-card">
+          <div class="scanner-card-header"><div><span class="eyebrow eyebrow-dark">ESCÁNER VALLEGRANDE</span><h2>Encuadra el código</h2></div><span class="scanner-live"><i></i> LISTO</span></div>
+          <div class="camera-preview" id="camera-preview">
+            <video id="camera-video" playsinline muted></video>
+            <div class="camera-glow"></div>
+            <span class="camera-corner corner-tl"></span><span class="camera-corner corner-tr"></span><span class="camera-corner corner-bl"></span><span class="camera-corner corner-br"></span>
+            <div class="camera-grid">
+              <span class="qr-square"><i></i></span><span class="qr-square"></span><span class="qr-fragment"></span><span class="qr-fragment"></span><span class="qr-square"><i></i></span>
+              <span class="qr-fragment"></span><span class="qr-square"></span><span class="qr-fragment"></span><span class="qr-square"></span><span class="qr-fragment"></span>
+              <span class="qr-square"><i></i></span><span class="qr-fragment"></span><span class="qr-square"></span><span class="qr-fragment"></span><span class="qr-square"><i></i></span>
+              <span class="qr-fragment"></span><span class="qr-square"></span><span class="qr-fragment"></span><span class="qr-square"></span><span class="qr-fragment"></span>
+              <span class="qr-square"><i></i></span><span class="qr-fragment"></span><span class="qr-square"><i></i></span><span class="qr-fragment"></span><span class="qr-square"></span>
+            </div>
+            <div class="scan-line"></div>
+            <div class="camera-hint"><span class="camera-icon">▣</span><span>Vista previa de cámara</span></div>
+            <span class="camera-flash">✦</span>
+          </div>
+          <p class="scanner-instruction">Coloca el código QR dentro del recuadro</p>
+          <button class="button button-primary button-full" id="activate-camera" type="button"><span>▣</span> Abrir cámara</button>
+          <div class="scanner-divider"><span></span><small>o</small><span></span></div>
+          <form id="manual-visit-form" class="manual-code-form">
+            <label class="field-label" for="project-code">Contenido del QR</label>
+            <div class="input-wrap"><span class="input-icon" aria-hidden="true">⌨</span><input id="project-code" name="projectCode" type="text" placeholder="Mínimo 3 caracteres" autocomplete="off" minlength="3" required></div>
+            <button class="button button-outline button-full" type="submit">Registrar visita</button>
+          </form>
+          <p class="form-status" id="scanner-status" role="status" aria-live="polite"></p>
+          <p class="camera-privacy"><span>♢</span> El espacio se agregará a tu pasaporte al validar su QR.</p>
+        </section>
+      </div>
+      <footer class="page-footer scanner-footer"><span>Vallegrande · Festival de Proyectos Tecnológicos</span><span>¿Necesitas ayuda? <a href="#">Contáctanos</a></span></footer>
+    </main>
+  </div>
+  <nav class="mobile-nav" aria-label="Navegación móvil"><a class="mobile-nav-item" href="perfil.html"><span>⌂</span>Inicio</a><a class="mobile-nav-item" href="perfil.html"><span>▤</span>Pasaporte</a><a class="mobile-nav-item selected" href="scaner.html"><span>▦</span>Escanear</a></nav>
+  <script src="../services/config.js" defer></script>
+  <script src="../services/scaner.js" defer></script>
+</body>
+</html>

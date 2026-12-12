@@ -1,0 +1,10 @@
+services:
+  vallegrande:
+    build: .
+    ports:
+      - "${PORT:-8080}:8080"
+    environment:
+      PORT: 8080
+      SHEETS_API_URL: ${SHEETS_API_URL:?Configura SHEETS_API_URL en .env}
+      SHEETS_API_TOKEN: ${SHEETS_API_TOKEN:?Configura SHEETS_API_TOKEN en .env}
+    restart: unless-stopped

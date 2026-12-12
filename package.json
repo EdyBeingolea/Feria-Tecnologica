@@ -1,0 +1,13 @@
+{
+  "name": "vallegrande-tech-festival",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server/server.js",
+    "check": "node --check server/server.js && node --check services/config.js && node --check services/login.js && node --check services/registro.js && node --check services/perfil.js && node --check services/scaner.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101116">
+  <title>Crear cuenta · Vallegrande</title>
+  <link rel="stylesheet" href="../styles/global.css">
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-showcase showcase-register">
+      <a class="brand brand-light institution-brand" href="login.html" aria-label="Vallegrande, inicio">
+        <span class="brand-mark">V</span><span>VALLEGRANDE<span class="brand-dot">.</span></span>
+      </a>
+      <div class="showcase-copy">
+        <span class="eyebrow"><span class="live-dot"></span> FESTIVAL DE PROYECTOS TECNOLÓGICOS</span>
+        <h1>Conoce ideas.<br>Explora <span>Vallegrande.</span></h1>
+        <p>Crea tu cuenta para recorrer los proyectos, escanear sus códigos QR y completar tu pasaporte tecnológico.</p>
+        <div class="ticket-art">
+          <div class="ticket-top"><span class="ticket-mini-brand">VALLEGRANDE <i>TECH</i></span><span class="ticket-year">EXPO</span></div>
+          <div class="ticket-name">FESTIVAL<br><span>DE PROYECTOS</span></div>
+          <div class="ticket-bottom"><span>INNOVACIÓN ESTUDIANTIL</span><span class="ticket-bars">▥ ▥ ▥</span></div>
+        </div>
+      </div>
+      <div class="showcase-bottom"><span>Vallegrande · Festival tecnológico</span><span>Ideas que conectan</span></div>
+      <span class="showcase-orb orb-one"></span><span class="showcase-orb orb-two"></span>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-topline"><span>¿Ya tienes una cuenta?</span><a class="text-link" href="login.html">Iniciar sesión <span aria-hidden="true">↗</span></a></div>
+      <div class="auth-card register-card">
+        <div class="auth-heading">
+          <span class="eyebrow eyebrow-dark">ÚNETE A LA COMUNIDAD</span>
+          <h2>Crea tu cuenta</h2>
+          <p>Regístrate con tu nombre, apellido y un nombre de usuario.</p>
+        </div>
+        <form class="form-stack" id="register-form">
+          <div class="form-grid">
+            <div><label class="field-label" for="name">Nombres</label><div class="input-wrap"><input id="name" name="firstNames" type="text" placeholder="Tus nombres" autocomplete="given-name" maxlength="80" required></div></div>
+            <div><label class="field-label" for="surname">Apellidos</label><div class="input-wrap"><input id="surname" name="lastNames" type="text" placeholder="Tus apellidos" autocomplete="family-name" maxlength="80" required></div></div>
+          </div>
+          <label class="field-label" for="register-username">Nombre de usuario</label>
+          <div class="input-wrap"><span class="input-icon" aria-hidden="true">@</span><input id="register-username" name="username" type="text" placeholder="Elige tu nombre de usuario" autocomplete="username" minlength="3" maxlength="30" pattern="[A-Za-z0-9._-]{3,30}" required></div>
+          <p class="form-hint">Tu nombre y apellido aparecerán en tu pasaporte de Vallegrande.</p>
+          <label class="checkbox-line"><input id="accept-terms" type="checkbox" required><span>Acepto los <a href="#">términos y condiciones</a> y la política de privacidad.</span></label>
+          <p class="form-status" id="register-status" role="status" aria-live="polite"></p>
+          <button class="button button-primary button-full" type="submit">Crear mi usuario <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="auth-switch">¿Ya tienes una cuenta de Vallegrande? <a href="login.html">Inicia sesión</a></p>
+      </div>
+      <div class="auth-legal">Al continuar, aceptas nuestros <a href="#">Términos</a> y <a href="#">Política de privacidad</a>.</div>
+    </section>
+  </main>
+  <script src="../services/config.js" defer></script>
+  <script src="../services/registro.js" defer></script>
+</body>
+</html>
